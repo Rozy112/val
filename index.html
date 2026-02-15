@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine Gift 💖</title>
+  <style>
+    body {
+      background: #ffe6f0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: #d61a6a;
+      text-align: center;
+    }
+    p {
+      margin-bottom: 10px;
+    }
+    button {
+      background: #ff6699;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ff3366;
+    }
+    #realGift {
+      display: none;
+      margin-top: 20px;
+      background: #fff0f5;
+      padding: 15px;
+      border-radius: 8px;
+      border: 1px dashed #d61a6a;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Happy Valentine’s Day Rodii 💖</h1>
+  <p>Click to download your gift!</p>
+
+  <button onclick="downloadGift()"> Download</button>
+
+  <div id="realGift">
+    <p>It is an analysis book 😄</p>
+    <p>I think this is the best gift for a math student 💖</p>
+  </div>
+
+  <script>
+    function downloadGift() {
+      // trigger download
+      const link = document.createElement("a");
+      link.href = "mybook.pdf";
+      link.download = "mybook.pdf";
+      link.click();
+
+      // show joke message
+      setTimeout(() => {
+        document.getElementById("realGift").style.display = "block";
+      }, 800);
+    }
+  </script>
+
+</body>
+</html>
